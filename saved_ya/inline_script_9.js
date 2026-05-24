@@ -1,0 +1,1 @@
+window.wb={namespace:function(n,e){for(var t=n.split("."),i=this,r=t.length,o=0;o<r;o++)void 0===i[t[o]]&&(i[t[o]]=e&&o===r-1?e:{}),i=i[t[o]];return i},getURLparam:function(n){return(RegExp("[\\?&]"+n+"=([^&#]*)","i").exec(location.href)||[,null])[1]}}

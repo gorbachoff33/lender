@@ -1,0 +1,1 @@
+["release","production","release-hotfix"].includes("production")&&(window.__HOST_REMOTE_VERSION__="14.10.5",window.__HOST_VERSION__="14.10.5"),window.__HOST_MODE__="production",console.group("BUILD INFO"),console.info("Version:","14.10.5"),console.info("Mode:","production"),console.info("Locale:","ru"),console.groupEnd()

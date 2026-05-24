@@ -1,0 +1,1 @@
+window.__MF_VERSIONS_FETCH__=fetch("https://static-basket-01.wbbasket.ru/vol0/data/prodversion-front-v2.json",{cache:"no-cache"}).then(o=>o.json()).catch(o=>{throw console.error("Failed to preload MF versions:",o),o})

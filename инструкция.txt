@@ -1,0 +1,14 @@
+node dump_sources_js.js "https://www.wildberries.ru/catalog/149863090/detail.aspx" "saved_sources_1"
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+npm i -D prettier
+npx prettier --write "saved_sources/**/*.js"
+
+node dump_sources_js.js "https://www.wildberries.ru/catalog/749162731/detail.aspx?size=1077994595" "saved_ya"
+npm i -D prettier
+npx prettier --write "saved_ya/**/*.js"
+
+C:\Users\pizpotli\cookie_agent\browsers\chrome-136\chrome-win64
+
+"C:\Program Files\Google\Chrome\Application\chrome.exe" --user-data-dir="C:\Users\pizpotli\Desktop\landing\puppeteer_profile" --profile-directory="Default"
